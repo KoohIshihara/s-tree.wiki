@@ -7,7 +7,7 @@ Image:
   Boteditor ----export----> ECA Rule <---import--- by other platform
 (eg. Chatcenter.ai, Messanger, LINE, etc...)
 
-## Requirement
+## Requirements
 ### Please make Chatcenter import ECA Rule of Scenario by Text directly
 Now, Chatcenter can import CSV file which explains template and automation rule. Just like this, We want you to 
 realize the function which can import ECA Rule directly. 
