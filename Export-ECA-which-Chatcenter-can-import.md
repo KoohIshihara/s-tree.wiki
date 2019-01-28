@@ -16,6 +16,6 @@ I hear that the server of chatcenter makes ECA rule, after making CSV format, wh
 
 ### Please teach me format
 I want know what format can be imported to chatcenter as ECA Rule.
-Could you give me some examples which can be imported to Chatcenter instead of CSV?
+Could you give me some basic examples which can be imported to Chatcenter instead of CSV?
 
 
