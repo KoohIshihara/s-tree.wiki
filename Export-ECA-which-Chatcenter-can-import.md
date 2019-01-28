@@ -13,6 +13,8 @@ Now, Chatcenter can import CSV file which explains template and automation rule.
 realize the function which can import ECA Rule directly. 
 
 I hear that the server of chatcenter makes ECA rule, after making CSV format, when a user edits automation rule and template or import CSV format. If so, can you develop API which can reserve ECA Rule by text directly (without mediating CSV File)?
+* If there are some different points, let me know. I don't understand the server of Chatcenter.ai in detail.
+
 
 ### Please teach me format
 I want know what format can be imported to chatcenter as ECA Rule.
